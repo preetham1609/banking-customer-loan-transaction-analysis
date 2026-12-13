@@ -1,0 +1,5 @@
+type_name,total_transactions,total_amount,average_amount
+Deposit,13300,33296643.83,2503.51
+Transfer,13070,32837376.45,2512.42
+Withdrawal,13023,32458024.87,2492.36
+Payment,4388,10956607.30,2496.95
